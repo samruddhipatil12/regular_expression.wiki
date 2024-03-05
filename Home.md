@@ -14,4 +14,6 @@
          Email : Shourya@gmail.com
          REGEX : [A-Z]{3,50}(@)[a-z]{3,50}(.){2,3}
   ### 2. Password
+         Password : Samruddhi@
+         REGEX : 
    
