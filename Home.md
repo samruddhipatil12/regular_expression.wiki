@@ -16,4 +16,23 @@
   ### 2. Password
          Password : Samruddhi@
          REGEX : [A-Z]{3,50}(@)
+  ### 3. Username 
+         Username : Sayee patil
+         REGEX : [A-z ]{3,50}
+  ### 4. Mobile No
+         Mobile no : +91 1234567809
+         REGEX : \+91\s\d{10}
+  ### 5. IFSC Code
+         IFSC : HDFC0001234
+         REGEX : [A-Z]{4}0[A-Z0-9]{6}
+  ### 6. Date of birth 
+         Date : 12-10-2003
+         REGEX : \d{2}-\d{2}-\d{4}
+  ### 7. Credit card number
+         credit card no : 4024 0071 2345 6789
+         REGEX : 4\d{3}\s?\d{4}\s?\d{4}\s?\d{4}$
+  ### 8. Particular Id
+         Id : 
+         REGEX : 
+
    
