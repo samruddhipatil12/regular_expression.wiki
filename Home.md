@@ -31,8 +31,15 @@
   ### 7. Credit card number
          credit card no : 4024 0071 2345 6789
          REGEX : 4\d{3}\s?\d{4}\s?\d{4}\s?\d{4}$
-  ### 8. Particular Id
-         Id : 
-         REGEX : 
+  ### 8. IP Address
+         Id : IPv4
+         REGEX : \b(?:\d{1,3}\.){3}\d{1,3}\b
+  ### 9. URL 
+         url :https://www.example.com/page123
+         REGEX :^(https?|ftp):\/\/[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(\/\S*)?$
+  ### 10. Hexadecimal Color Code
+         code : #3CB371
+         REGEX :(#)[0-9A-Fa-f]{6}
+
 
    
